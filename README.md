@@ -57,6 +57,4 @@ To develop a comprehensive credit card weekly dashboard covering revenue, intere
 ## Author
 **Ananta Singh Baghel**
 
-Aspiring Data Analyst
-
  LinkedIn: [ ]

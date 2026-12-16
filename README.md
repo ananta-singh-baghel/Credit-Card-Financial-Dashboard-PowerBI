@@ -28,10 +28,10 @@ To develop a comprehensive credit card weekly dashboard covering revenue, intere
 
 ## Dashboards
 ### CC Transaction Report
-![CC Transaction](images/cc_transaction_dashboard.png)
+![CC Transaction](Credit%20Card%20Financial%20Dashboard%202-Power%20BI.png)
 
 ### CC Customer Report
-![CC Customer](images/cc_customer_dashboard.png)
+![CC Customer](Credit%20Card%20Financial%20Dashboard-Power%20BI.png)
 
 ## Key Insights (Week 53)
 - Overall revenue is **57M**, total interest **8M**, transaction amount **46M**
